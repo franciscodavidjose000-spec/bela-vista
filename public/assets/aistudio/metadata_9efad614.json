@@ -1,0 +1,6 @@
+{
+  "name": "Bela Vista Restaurante · River Club",
+  "description": "Onde o sabor encontra a tradição e o requinte no Soyo, Angola. Gastronomia, sumos naturais, terraço à beira-rio, shisha lounge e música ao vivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
